@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.FinanceTracker" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#1D9E75</item>
+        <item name="colorPrimaryVariant">#0F6E56</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#FAC775</item>
+        <item name="colorTertiary">#3B8BD4</item>
+    </style>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Internet for AI Insights -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- For bill reminder notifications -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- To reschedule reminders after phone restart -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Finance Tracker"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FinanceTracker">
+
+        <activity
+            android:name=".ui.dashboard.DashboardActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.transactions.AddTransactionActivity"
+            android:launchMode="singleTop" />
+        <activity
+            android:name=".ui.budget.BudgetActivity"
+            android:launchMode="singleTop" />
+        <activity
+            android:name=".ui.bills.BillsActivity"
+            android:launchMode="singleTop" />
+
+        <!-- AI Insights screen -->
+        <activity
+            android:name=".ui.insights.AIInsightsActivity"
+            android:exported="false" />
+
+        <!-- WorkManager: re-schedule bill reminders after phone restart -->
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ReschedulingJobService"
+            android:exported="false" />
+    </application>
+</manifest>

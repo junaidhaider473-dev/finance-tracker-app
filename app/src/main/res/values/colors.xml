@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1D9E75</color>
+    <color name="colorPrimaryDark">#0F6E56</color>
+    <color name="colorPrimaryLight">#E1F5EE</color>
+    <color name="colorAccent">#FAC775</color>
+    <color name="colorBackground">#F2F2F2</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorIncome">#2E7D32</color>
+    <color name="colorExpense">#C62828</color>
+    <color name="colorBudgetOk">#4CAF50</color>
+    <color name="colorBudgetWarning">#FF9800</color>
+    <color name="colorBudgetOver">#F44336</color>
+    <color name="colorOverdue">#B71C1C</color>
+    <color name="colorOverdueBg">#FFEBEE</color>
+    <color name="colorTextPrimary">#212121</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+</resources>
